@@ -211,33 +211,51 @@
             <div class="max-w-4xl 2xl:max-w-6xl mx-auto">
                 <!-- Контейнер для карты -->
                 <div class="bg-white rounded-2xl md:rounded-3xl shadow-lg overflow-hidden">
-                    <!-- Ваша встроенная Яндекс Карта -->
-                    <div class="h-96 md:h-[500px] relative">
 
-                        <!-- Кликабельное изображение карты -->
-                        <a href="https://yandex.by"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           title="Открыть в Яндекс Картах"
-                           class="block w-full h-full">
-                            <img src="/img/maps.webp" alt="Карта проезда: ул. Котовского, д. 9а, Минск" class="w-full h-full object-cover">
-                        </a>
+                    <!-- Изображение карты -->
+                    <div class="h-96 md:h-[500px] relative">
+                        <img src="/img/maps.webp" alt="Карта проезда: ул. Котовского, д. 9а, Минск" class="w-full h-full object-cover">
 
                         <!-- Наложение с информацией -->
                         <div class="absolute top-4 left-4 bg-white/95 border border-gray-200 rounded-lg p-4 shadow-lg max-w-xs">
                             <h4 class="font-bold text-gray-900 mb-2">ЧТУП «Гидротрансформатор»</h4>
                             <p class="text-sm text-gray-600 mb-2">ул. Котовского, д. 9а, ком. 12, Минск</p>
-                            <div class="flex items-center text-sm text-gray-600 mb-3">
+                            <div class="flex items-center text-sm text-gray-600">
                                 <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                                 Пн-Пт: 9:00 - 18:00
                             </div>
-                            <!-- Кнопка перехода на карты -->
+                        </div>
+                    </div>
+
+                    <!-- Темная панель с координатами и кнопками (как на примере) -->
+                    <div class="bg-[#181818] text-white px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <!-- Координаты с функцией копирования -->
+                        <button type="button"
+                                onclick="navigator.clipboard.writeText('53.8706, 27.6566'); const span = this.querySelector('span'); const orig = span.textContent; span.textContent = 'Скопировано!'; setTimeout(() => span.textContent = orig, 1500);"
+                                class="flex items-center text-gray-300 hover:text-white transition-colors font-mono text-sm md:text-base cursor-pointer group"
+                                title="Нажмите, чтобы скопировать координаты">
+                            <svg class="w-5 h-5 mr-2.5 text-orange-500 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                            </svg>
+                            <span>53.8706, 27.6566</span>
+                        </button>
+
+                        <!-- Кнопки навигаторов -->
+                        <div class="flex flex-wrap items-center justify-center gap-3 w-full sm:w-auto">
                             <a href="https://yandex.by"
                                target="_blank"
                                rel="noopener noreferrer"
-                               class="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800 transition-colors">
-                                Открыть в Яндекс Картах
-                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                               class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-black font-semibold text-sm tracking-wide transition-colors uppercase">
+                                Яндекс Карты
+                                <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+                            </a>
+
+                            <a href="https://google.com"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl border border-gray-600 hover:border-gray-400 hover:bg-white/5 text-white font-medium text-sm tracking-wide transition-colors uppercase">
+                                Google
+                                <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7V17"/></svg>
                             </a>
                         </div>
                     </div>
