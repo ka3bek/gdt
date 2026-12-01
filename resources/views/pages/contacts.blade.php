@@ -242,7 +242,7 @@
 
                         <!-- Кнопки навигаторов -->
                         <div class="flex flex-wrap items-center justify-center gap-3 w-full sm:w-auto">
-                            <a href="https://yandex.by/maps/157/minsk/?ll=27.656621%2C53.870665&mode=routes&rtext=~53.870665%2C27.656621&rtt=mt&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D193710186009&z=14"
+                            <a href="https://yandex.by/maps/org/gidrotransformator/193710186009/?ll=27.656621%2C53.870665&z=14"
                                target="_blank"
                                rel="noopener noreferrer"
                                class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-secondary-500 hover:bg-secondary-600 text-black font-semibold text-sm tracking-wide transition-colors uppercase">
