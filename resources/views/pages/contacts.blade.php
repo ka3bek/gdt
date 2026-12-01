@@ -151,8 +151,9 @@
                 <div class="bg-white rounded-2xl md:rounded-3xl shadow-lg overflow-hidden">
                     <!-- Ваша встроенная Яндекс Карта -->
                     <div class="h-96 md:h-[500px] relative">
-                        <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A094877591a1c9522e26fba09a49fc75749ba9308cf5525f8233faaeea82baf19&amp;width=100%25&amp;height=100%&amp;lang=ru_RU&amp;scroll=true"></script>
+{{--                        <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A094877591a1c9522e26fba09a49fc75749ba9308cf5525f8233faaeea82baf19&amp;width=100%25&amp;height=100%&amp;lang=ru_RU&amp;scroll=true"></script>--}}
 
+                        <img src ="/img/maps.webp">
                         <!-- Наложение с информацией -->
                         <div class="absolute top-4 left-4 bg-white/95 border border-gray-200 rounded-lg p-4 shadow-lg max-w-xs">
                             <h4 class="font-bold text-gray-900 mb-2">ЧТУП «Гидротрансформатор»</h4>
