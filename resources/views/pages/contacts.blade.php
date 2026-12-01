@@ -146,22 +146,99 @@
                 <div class="w-24 md:w-32 h-1.5 bg-secondary-500 mx-auto rounded-full"></div>
             </div>
 
+{{--            <div class="max-w-4xl 2xl:max-w-6xl mx-auto">--}}
+{{--                <!-- Контейнер для карты -->--}}
+{{--                <div class="bg-white rounded-2xl md:rounded-3xl shadow-lg overflow-hidden">--}}
+{{--                    <!-- Ваша встроенная Яндекс Карта -->--}}
+{{--                    <div class="h-96 md:h-[500px] relative">--}}
+
+{{--                        <img src ="/img/maps.webp">--}}
+{{--                        <!-- Наложение с информацией -->--}}
+{{--                        <div class="absolute top-4 left-4 bg-white/95 border border-gray-200 rounded-lg p-4 shadow-lg max-w-xs">--}}
+{{--                            <h4 class="font-bold text-gray-900 mb-2">ЧТУП «Гидротрансформатор»</h4>--}}
+{{--                            <p class="text-sm text-gray-600 mb-2">ул. Котовского, д. 9а, ком. 12, Минск</p>--}}
+{{--                            <div class="flex items-center text-sm text-gray-600">--}}
+{{--                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>--}}
+{{--                                Пн-Пт: 9:00 - 18:00--}}
+{{--                            </div>--}}
+{{--                        </div>--}}
+{{--                    </div>--}}
+
+{{--                    <!-- Под картой -->--}}
+{{--                    <div class="p-6 md:p-8">--}}
+{{--                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">--}}
+{{--                            <div>--}}
+{{--                                <h3 class="text-xl font-bold text-gray-900 mb-4">На общественном транспорте</h3>--}}
+{{--                                <ul class="space-y-2 text-gray-600">--}}
+{{--                                    <li class="flex items-start">--}}
+{{--                                        <svg class="w-5 h-5 text-secondary-500 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>--}}
+{{--                                        <span>Автобусы: 9, 9д, 16, 21, 22, 87С, 93, 112аС</span>--}}
+{{--                                    </li>--}}
+{{--                                    <li class="flex items-start">--}}
+{{--                                        <svg class="w-5 h-5 text-secondary-500 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>--}}
+{{--                                        <span>Троллейбусы: 3, 3п, 26, 34, 69</span>--}}
+{{--                                    </li>--}}
+{{--                                    <li class="flex items-start">--}}
+{{--                                        <svg class="w-5 h-5 text-secondary-500 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>--}}
+{{--                                        <span>Остановка: «Улица Котовского»</span>--}}
+{{--                                    </li>--}}
+{{--                                </ul>--}}
+{{--                            </div>--}}
+{{--                            <div>--}}
+{{--                                <h3 class="text-xl font-bold text-gray-900 mb-4">На автомобиле</h3>--}}
+{{--                                <ul class="space-y-2 text-gray-600">--}}
+{{--                                    <li class="flex items-start">--}}
+{{--                                        <svg class="w-5 h-5 text-secondary-500 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>--}}
+{{--                                        <span>Бесплатная парковка на территории</span>--}}
+{{--                                    </li>--}}
+{{--                                    <li class="flex items-start">--}}
+{{--                                        <svg class="w-5 h-5 text-secondary-500 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>--}}
+{{--                                        <span>Въезд со стороны ул. Орджоникидзе</span>--}}
+{{--                                    </li>--}}
+{{--                                    <li class="flex items-start">--}}
+{{--                                        <svg class="w-5 h-5 text-secondary-500 mr-2 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>--}}
+{{--                                        <span>GPS координаты: 53.8706, 27.6566</span>--}}
+{{--                                    </li>--}}
+{{--                                </ul>--}}
+{{--                            </div>--}}
+{{--                        </div>--}}
+{{--                    </div>--}}
+{{--                </div>--}}
+{{--            </div>--}}
+
+
+
             <div class="max-w-4xl 2xl:max-w-6xl mx-auto">
                 <!-- Контейнер для карты -->
                 <div class="bg-white rounded-2xl md:rounded-3xl shadow-lg overflow-hidden">
                     <!-- Ваша встроенная Яндекс Карта -->
                     <div class="h-96 md:h-[500px] relative">
-{{--                        <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A094877591a1c9522e26fba09a49fc75749ba9308cf5525f8233faaeea82baf19&amp;width=100%25&amp;height=100%&amp;lang=ru_RU&amp;scroll=true"></script>--}}
 
-                        <img src ="/img/maps.webp">
+                        <!-- Кликабельное изображение карты -->
+                        <a href="https://yandex.by"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           title="Открыть в Яндекс Картах"
+                           class="block w-full h-full">
+                            <img src="/img/maps.webp" alt="Карта проезда: ул. Котовского, д. 9а, Минск" class="w-full h-full object-cover">
+                        </a>
+
                         <!-- Наложение с информацией -->
                         <div class="absolute top-4 left-4 bg-white/95 border border-gray-200 rounded-lg p-4 shadow-lg max-w-xs">
                             <h4 class="font-bold text-gray-900 mb-2">ЧТУП «Гидротрансформатор»</h4>
                             <p class="text-sm text-gray-600 mb-2">ул. Котовского, д. 9а, ком. 12, Минск</p>
-                            <div class="flex items-center text-sm text-gray-600">
+                            <div class="flex items-center text-sm text-gray-600 mb-3">
                                 <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
                                 Пн-Пт: 9:00 - 18:00
                             </div>
+                            <!-- Кнопка перехода на карты -->
+                            <a href="https://yandex.by"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="inline-flex items-center text-sm font-medium text-blue-600 hover:text-blue-800 transition-colors">
+                                Открыть в Яндекс Картах
+                                <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                            </a>
                         </div>
                     </div>
 
@@ -206,6 +283,9 @@
                     </div>
                 </div>
             </div>
+
+
+
         </div>
     </section>
 
