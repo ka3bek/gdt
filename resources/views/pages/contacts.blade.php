@@ -250,7 +250,7 @@
                                 <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7V17"/></svg>
                             </a>
 
-                            <a href="https://google.com"
+                            <a href="https://maps.app.goo.gl/DbqFy2vEwLvXv9Cz8"
                                target="_blank"
                                rel="noopener noreferrer"
                                class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl border border-gray-600 hover:border-gray-400 hover:bg-white/5 text-white font-medium text-sm tracking-wide transition-colors uppercase">
