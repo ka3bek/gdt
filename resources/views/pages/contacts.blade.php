@@ -234,7 +234,7 @@
                                 onclick="navigator.clipboard.writeText('53.8706, 27.6566'); const span = this.querySelector('span'); const orig = span.textContent; span.textContent = 'Скопировано!'; setTimeout(() => span.textContent = orig, 1500);"
                                 class="flex items-center text-gray-300 hover:text-white transition-colors font-mono text-sm md:text-base cursor-pointer group"
                                 title="Нажмите, чтобы скопировать координаты">
-                            <svg class="w-5 h-5 mr-2.5 text-orange-500 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <svg class="w-5 h-5 mr-2.5 text-primary-500 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
                             </svg>
                             <span>53.8706, 27.6566</span>
@@ -242,10 +242,10 @@
 
                         <!-- Кнопки навигаторов -->
                         <div class="flex flex-wrap items-center justify-center gap-3 w-full sm:w-auto">
-                            <a href="https://yandex.by"
+                            <a href="https://yandex.by/maps/157/minsk/?ll=27.656621%2C53.870665&mode=routes&rtext=~53.870665%2C27.656621&rtt=mt&ruri=~ymapsbm1%3A%2F%2Forg%3Foid%3D193710186009&z=14"
                                target="_blank"
                                rel="noopener noreferrer"
-                               class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-black font-semibold text-sm tracking-wide transition-colors uppercase">
+                               class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-primary-500 hover:bg-primary-600 text-black font-semibold text-sm tracking-wide transition-colors uppercase">
                                 Яндекс Карты
                                 <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7V17"/></svg>
                             </a>
