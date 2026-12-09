@@ -473,7 +473,7 @@
         const video = document.getElementById('hero-video');
         if (video && typeof Hls !== 'undefined' && Hls.isSupported()) {
             const hls = new Hls();
-            hls.loadSource('{{ asset("video/output.m3u8") }}');
+            hls.loadSource('{{ asset('storage/video/output.m3u8') }}');
             hls.attachMedia(video);
 
             video.addEventListener('loadedmetadata', function() {
