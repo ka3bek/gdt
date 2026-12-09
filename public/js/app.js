@@ -58,7 +58,7 @@ class App {
         const video = document.getElementById('hero-video');
         if (video && Hls && Hls.isSupported()) {
             const hls = new Hls();
-            hls.loadSource(video.dataset.src || 'https://cdn.needlefelting.ru/gdt/video/output.m3u8');
+            hls.loadSource(video.dataset.src || '{{ asset("video/output.m3u8") }}');
             hls.attachMedia(video);
         }
     }
