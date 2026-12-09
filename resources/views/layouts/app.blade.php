@@ -30,7 +30,7 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
     <!-- Предзагрузка критичных ресурсов -->
-    <link rel="preload" href="{{ asset('https://cdn.needlefelting.ru/gdt/video/output.m3u8') }}" as="fetch" crossorigin>
+    <link rel="preload" href="https://cdn.needlefelting.ru/gdt/video/output.m3u8" as="fetch" crossorigin>
 
 
     <style>
@@ -473,7 +473,7 @@
         const video = document.getElementById('hero-video');
         if (video && typeof Hls !== 'undefined' && Hls.isSupported()) {
             const hls = new Hls();
-            hls.loadSource('{{ asset("https://cdn.needlefelting.ru/gdt/video/output.m3u8") }}');
+            hls.loadSource('https://cdn.needlefelting.ru/gdt/video/output.m3u8');
             hls.attachMedia(video);
 
             video.addEventListener('loadedmetadata', function() {

@@ -17,7 +17,7 @@
                    poster="{{ asset('video/preview.jpg') }}"
                    aria-label="Видео процесса ремонта гидротрансформатора"
                    data-video-id="repair-process">
-                <source src="{{ asset('https://cdn.needlefelting.ru/gdt/video/output.m3u8') }}" type="application/x-mpegURL">
+                <source src="https://cdn.needlefelting.ru/gdt/video/output.m3u8" type="application/x-mpegURL">
             </video>
         </div>
         <div class="mt-8 md:mt-12 text-center max-w-3xl mx-auto">
