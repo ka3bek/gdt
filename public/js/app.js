@@ -29,8 +29,8 @@ class App {
 
         // Закрытие по клику вне меню
         document.addEventListener('click', (e) => {
-            if (mobileMenu && mobileMenu.classList.contains('show') && 
-                !mobileMenu.contains(e.target) && 
+            if (mobileMenu && mobileMenu.classList.contains('show') &&
+                !mobileMenu.contains(e.target) &&
                 !mobileBtn.contains(e.target)) {
                 this.closeMobileMenu();
             }
@@ -58,7 +58,7 @@ class App {
         const video = document.getElementById('hero-video');
         if (video && Hls && Hls.isSupported()) {
             const hls = new Hls();
-            hls.loadSource(video.dataset.src || '{{ asset("video/output.m3u8") }}');
+            hls.loadSource(video.dataset.src || '{{ asset("https://cdn.needlefelting.ru/gdt/video/output.m3u8") }}');
             hls.attachMedia(video);
         }
     }
@@ -91,7 +91,7 @@ class App {
         // Закрытие по клику на оверлей
         document.addEventListener('click', (e) => {
             const callbackModal = document.getElementById('callback-modal');
-            if (callbackModal && callbackModal.classList.contains('show') && 
+            if (callbackModal && callbackModal.classList.contains('show') &&
                 e.target === callbackModal) {
                 this.closeCallback();
             }
@@ -172,9 +172,9 @@ class App {
         }`;
         notification.textContent = message;
         notification.style.transform = 'translateX(400px)';
-        
+
         document.body.appendChild(notification);
-        
+
         setTimeout(() => {
             notification.style.transform = 'translateX(0)';
         }, 10);
@@ -194,11 +194,11 @@ class App {
                     e.preventDefault();
                     const targetId = anchor.getAttribute('href');
                     const targetElement = document.querySelector(targetId);
-                    
+
                     if (targetElement) {
                         // Закрываем мобильное меню если открыто
                         this.closeMobileMenu();
-                        
+
                         targetElement.scrollIntoView({
                             behavior: 'smooth',
                             block: 'start'
@@ -235,7 +235,7 @@ class App {
             if (e.target.matches('[data-callback]') || e.target.closest('[data-callback]')) {
                 window.openCallback?.();
             }
-            
+
             if (e.target.matches('[data-close]') || e.target.closest('[data-close]')) {
                 const target = e.target.closest('[data-close]');
                 const modalId = target.dataset.close;
@@ -252,7 +252,7 @@ class App {
             if (e.key === 'Escape') {
                 window.closeCallback?.();
                 this.closeMobileMenu();
-                
+
                 // Закрытие других модалок
                 document.querySelectorAll('.modal.show').forEach(modal => {
                     modal.classList.remove('show');
@@ -266,7 +266,7 @@ class App {
 // Инициализация при загрузке
 document.addEventListener('DOMContentLoaded', () => {
     window.app = new App();
-    
+
     // Для обратной совместимости
     window.openCallback = () => window.app?.openCallback?.();
     window.closeCallback = () => window.app?.closeCallback?.();
