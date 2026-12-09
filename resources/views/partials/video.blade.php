@@ -8,16 +8,17 @@
             <div class="w-24 md:w-32 h-1.5 bg-secondary-500 mx-auto rounded-full"></div>
         </div>
         <div class="max-w-4xl 2xl:max-w-6xl mx-auto rounded-xl md:rounded-2xl lg:rounded-3xl overflow-hidden shadow-xl md:shadow-2xl lg:shadow-3xl">
-            <video id="hero-video" class="w-full aspect-video video-player"
+            <video id="hero-video"
+                   class="w-full aspect-video video-player"
+                   data-src="https://cdn.needlefelting.ru/gdt/video/output.m3u8"
+                   poster="https://gidrotransformator.by/video/preview.jpg"
+                   aria-label="Видео процесса ремонта гидротрансформатора"
+                   data-video-id="repair-process"
                    muted
                    playsinline
                    loop
                    controls
-                   preload="metadata"
-                   poster="{{ asset('video/preview.jpg') }}"
-                   aria-label="Видео процесса ремонта гидротрансформатора"
-                   data-video-id="repair-process">
-                <source src="https://cdn.needlefelting.ru/gdt/video/output.m3u8" type="application/x-mpegURL">
+                   preload="metadata">
             </video>
         </div>
         <div class="mt-8 md:mt-12 text-center max-w-3xl mx-auto">
